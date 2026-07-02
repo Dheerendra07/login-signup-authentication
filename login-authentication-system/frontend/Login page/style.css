@@ -1,0 +1,259 @@
+/*======================================
+        GOOGLE FONT
+======================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*======================================
+            RESET
+======================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at top left, #6d5dfc 0%, transparent 40%),
+        radial-gradient(circle at bottom right, #00d4ff 0%, transparent 35%),
+        linear-gradient(135deg, #081120, #111c35, #191970);
+
+    position: relative;
+}
+
+body::before,
+body::after {
+
+    content: "";
+    position: absolute;
+
+    border-radius: 50%;
+    filter: blur(120px);
+
+    animation: float 15s ease-in-out infinite;
+
+    z-index: 0;
+}
+
+body::before {
+
+    width: 350px;
+    height: 350px;
+
+    background: #6d5dfc;
+
+    top: -120px;
+    left: -100px;
+}
+
+body::after {
+
+    width: 420px;
+    height: 420px;
+
+    background: #00d4ff;
+
+    right: -150px;
+    bottom: -150px;
+
+    animation-delay: 5s;
+}
+
+.container {
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+
+    position: relative;
+    z-index: 5;
+}
+
+.login-box {
+
+    width: 420px;
+
+    position: relative;
+
+    padding: 45px;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, .08);
+
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+
+    box-shadow:
+
+        0 25px 70px rgba(0, 0, 0, .45),
+
+        inset 0 1px 0 rgba(255, 255, 255, .25);
+
+    overflow: hidden;
+
+    animation: cardAppear 1s ease;
+}
+
+.login-box::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: -2px;
+
+    background:
+
+        linear-gradient(130deg,
+            #6d5dfc,
+            #00d4ff,
+            #9b5cff,
+            #6d5dfc);
+
+    background-size: 400%;
+
+    border-radius: 30px;
+
+    animation: borderMove 10s linear infinite;
+
+    z-index: -2;
+}
+
+.login-box::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 2px;
+
+    border-radius: 28px;
+
+    background: rgba(17, 28, 53, .92);
+
+    z-index: -1;
+}
+
+.login-box h1 {
+
+    color: #fff;
+
+    text-align: center;
+
+    font-size: 2rem;
+
+    font-weight: 700;
+
+    letter-spacing: .5px;
+
+    margin-bottom: 10px;
+}
+
+.login-box p {
+
+    color: #b9c8ff;
+
+    text-align: center;
+
+    line-height: 1.7;
+
+    margin-bottom: 35px;
+
+    font-size: .95rem;
+}
+
+.input-box {
+
+    margin-bottom: 22px;
+
+    position: relative;
+}
+
+.input-box input {
+
+    width: 100%;
+
+    padding: 17px 18px;
+
+    border-radius: 16px;
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+    background: rgba(255, 255, 255, .06);
+
+    color: #fff;
+
+    font-size: 15px;
+
+    transition: .4s;
+
+    outline: none;
+}
+
+.input-box input::placeholder {
+    color: #cfd9ff;
+}
+
+.input-box input:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 0 3px rgba(0, 212, 255, .18);
+}
+
+button {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background: linear-gradient(90deg, #6d5dfc, #00d4ff);
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+}
+
+#message {
+    display: block;
+    margin-top: 16px;
+    color: #fff;
+    text-align: center;
+    font-size: 0.95rem;
+}
